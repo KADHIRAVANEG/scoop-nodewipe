@@ -1,12 +1,12 @@
 {
-    "version": "1.0.1",
+    "version": "1.0.2",
     "description": "Find and reclaim disk space from stray dev artifacts across 39+ ecosystems",
     "homepage": "https://github.com/KADHIRAVANEG/nodewipe",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/KADHIRAVANEG/nodewipe/releases/download/v1.0.1/nodewipe-windows-x86_64.exe#/nodewipe.exe",
-            "hash": "a4a4ee81d9224696c18d87b58d2cc731278c0bbdd72d6c39d32c557c88c1e436"
+            "url": "https://github.com/KADHIRAVANEG/nodewipe/releases/download/v1.0.2/nodewipe-windows-x86_64.exe#/nodewipe.exe",
+            "hash": "6474c0a62edd43d2c923c8db94ad050b823d74d80673d6f4ee7bea9795076dd1"
         }
     },
     "bin": "nodewipe.exe",
